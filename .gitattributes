@@ -1,0 +1,4 @@
+# Preserve the exact bytes referenced in the release checksums on every OS.
+/data/contents.csv -text
+/data/manifest.json -text
+/data/SHA256SUMS -text

@@ -1,6 +1,7 @@
 /raw/
 /outputs/
 /extension/
+/atlas-data/
 /enriched/*
 !/enriched/query.sql
 !/enriched/使用说明.md

@@ -2,7 +2,7 @@
 
 **全球地表变化与 OpenStreetMap 建筑首次记录时间差，2007–2026 年。** 本项目将不透水面变化与 OSM 历史建筑记录对齐到 0.001° × 0.001° 的经纬度网格。研究样本包括 276,011,317 个有信号的网格，每个网格保留 20 年的记录。
 
-**[下载全球网格主表与逐年明细 · GitHub Releases](https://github.com/xiaoyangyyy/global-mapping-delay-atlas/releases/tag/v1.0.0)**（正在分批上传）。每个 ZIP 均可独立解压。按年份下载对应的所有 `panel-年份-序号.zip`，按网格分析则下载所有 `grid-序号.zip`。配套字典和查询脚本在 [metadata.zip](https://github.com/xiaoyangyyy/global-mapping-delay-atlas/releases/download/v1.0.0/metadata.zip) 中。
+**[下载全球网格主表与逐年明细 · GitHub Releases](https://github.com/xiaoyangyyy/global-mapping-delay-atlas/releases/tag/v1.0.0)** · **[按年份下载与自动校验](DOWNLOAD.md)**。完整数据共 25.86 GB。每个 ZIP 均可独立解压。按年份下载对应的所有 `panel-年份-序号.zip`，按网格分析则下载所有 `grid-序号.zip`。配套字典和查询脚本在 [metadata.zip](https://github.com/xiaoyangyyy/global-mapping-delay-atlas/releases/download/v1.0.0/metadata.zip) 中。
 
 仓库提供可直接分析的全球、国家和城市年度汇总，另附网格样本、处理代码和全量运行的核对记录。5,520,226,340 行网格年度明细随 Release 分发。原始影像和 OSM 全历史需从源站获取。只读 CSV 无需运行全球下载流程。
 
