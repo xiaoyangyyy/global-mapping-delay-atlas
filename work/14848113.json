@@ -1,0 +1,796 @@
+{
+  "files": [
+    {
+      "key": "GISA_new_1972_2021_40N_100W.tif",
+      "size": 212972072,
+      "checksum": "md5:1b159cd8d95560e23f3c927e70b148f8",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_40W.tif",
+      "size": 39638712,
+      "checksum": "md5:69c6052c5a8f8803c5d7d9c2d6fc1355",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_40W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_100E.tif",
+      "size": 40987266,
+      "checksum": "md5:c84566f99d8b46e3842b0c32c445d923",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_100E.tif",
+      "size": 54731625,
+      "checksum": "md5:ed334a8f80ea45d74fcf35eae70dabab",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_0W.tif",
+      "size": 64757007,
+      "checksum": "md5:5e2384f5af548a36437c67d8fee21f6d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_20W.tif",
+      "size": 75647894,
+      "checksum": "md5:8597a2d29cff160bfc70626ff9ae812f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_20W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_120E.tif",
+      "size": 131409762,
+      "checksum": "md5:a27bb53eb3f645b7a2242051ddf4ebf7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_120E.tif",
+      "size": 37562376,
+      "checksum": "md5:beb24290d2990fca1e9c5b87fabe4929",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_20E.tif",
+      "size": 63800438,
+      "checksum": "md5:bd5d452b5e1c641121912bb283da51c6",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_100E.tif",
+      "size": 76002387,
+      "checksum": "md5:99c16099035cc25eb4498d41a5a71698",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_60W.tif",
+      "size": 70514375,
+      "checksum": "md5:111c7b8a6070ab99d65547e002154fd9",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_20E.tif",
+      "size": 188814387,
+      "checksum": "md5:6b7c6174e57970517f48bd498785197f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40S_160E.tif",
+      "size": 35571970,
+      "checksum": "md5:8e57b306a4619cf99c8a4bd9a5179fae",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40S_160E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_60E.tif",
+      "size": 92173124,
+      "checksum": "md5:aa098c7fbe7acc1eb42cc4c99d83944b",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_60E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_140E.tif",
+      "size": 49082844,
+      "checksum": "md5:f218035ed4daa7a2361d833cc8163ba5",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_140W.tif",
+      "size": 50493516,
+      "checksum": "md5:5bd723a19f6b176713b39d70d4dee003",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_140W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_80W.tif",
+      "size": 52396466,
+      "checksum": "md5:528057b6bd850d919f1e35245c15d15f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_140E.tif",
+      "size": 38425848,
+      "checksum": "md5:a970efd48af0849821854031a39d7f38",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_80W.tif",
+      "size": 51296638,
+      "checksum": "md5:a6652f29b330d3098707b294618a9453",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_180W.tif",
+      "size": 34138940,
+      "checksum": "md5:5411851ca7ad7ed838a5fb9bfb83b5e5",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_180W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_80E.tif",
+      "size": 35514478,
+      "checksum": "md5:735f4d11a8708924769fd68dc97ff546",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_80E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_140E.tif",
+      "size": 35140878,
+      "checksum": "md5:33fa73342421567c08009fa32149beb4",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_40E.tif",
+      "size": 102357224,
+      "checksum": "md5:0a114a2b6e2434a1fed65d2a027c6f98",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_40E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40S_180W.tif",
+      "size": 34138940,
+      "checksum": "md5:fa2bea44bdaa7e40f0177d4a87513143",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40S_180W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_60W.tif",
+      "size": 35013448,
+      "checksum": "md5:61256cfb33b57134a758d0e23b5337f0",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_160E.tif",
+      "size": 36003912,
+      "checksum": "md5:7e5f7769732531853bde83228aeec3cf",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_160E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_100W.tif",
+      "size": 42388004,
+      "checksum": "md5:e4fba05dd6d956962f92a3f788beee65",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_160E.tif",
+      "size": 34152695,
+      "checksum": "md5:b8f3cdf094e870c8b6acb0eab341fae9",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_160E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_40E.tif",
+      "size": 38233581,
+      "checksum": "md5:c0c02a3742265942a923c0639bc39bf5",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_40E.tif/content"
+      }
+    },
+    {
+      "key": "preview.jpg",
+      "size": 1602761,
+      "checksum": "md5:004a8751148b234023a47ca6e57a4e3b",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/preview.jpg/content"
+      }
+    },
+    {
+      "key": "README.txt",
+      "size": 1161,
+      "checksum": "md5:3f96d259ddf1ae297d47e0cbded390ce",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/README.txt/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_80E.tif",
+      "size": 34274571,
+      "checksum": "md5:334fa15919756e7ec64f9891c4c592dc",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_80E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_80E.tif",
+      "size": 50691747,
+      "checksum": "md5:b79f0ffcc7e25d8d74e1787014df728c",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_80E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_40E.tif",
+      "size": 36046713,
+      "checksum": "md5:b9248d3da978de916dca4964270edbe7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_40E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_100W.tif",
+      "size": 34140852,
+      "checksum": "md5:4035e532239c0c84dde6fadd704836b1",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_140W.tif",
+      "size": 58221731,
+      "checksum": "md5:b158c0ee63cc36e2a5e0e368a7284e2a",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_140W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_60E.tif",
+      "size": 131577088,
+      "checksum": "md5:0f30f31c9624eb8d572658c80e0cb07f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_60E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_60W.tif",
+      "size": 34138940,
+      "checksum": "md5:64d422fd4776aced346c9f0598876f45",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_60E.tif",
+      "size": 37101799,
+      "checksum": "md5:4e80d4f9e1a15455d5279e09a157ad22",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_60E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_80W.tif",
+      "size": 66316848,
+      "checksum": "md5:78edb0b2f9bd7cb1c7c97885f9d6545d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_100W.tif",
+      "size": 82068689,
+      "checksum": "md5:33c55f5ef7a06a5083a6e16ad9db2f33",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_120E.tif",
+      "size": 73852738,
+      "checksum": "md5:e3759a45e8df6b1792494062df9c24eb",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_120W.tif",
+      "size": 110166166,
+      "checksum": "md5:5abd302d96f99638cb77c88c79baa946",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_120W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_160W.tif",
+      "size": 34501892,
+      "checksum": "md5:39acb488ecde775e64a869fb8cf18b48",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_160W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_180W.tif",
+      "size": 34138940,
+      "checksum": "md5:52dce750348bb939a3beeac607a6266d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_180W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40S_80W.tif",
+      "size": 35435444,
+      "checksum": "md5:a7a1ad661a1ea0198f77ad38c6bca294",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40S_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_20W.tif",
+      "size": 100912783,
+      "checksum": "md5:01bc99bc9acec449b798502794ddae28",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_20W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40S_140E.tif",
+      "size": 34932719,
+      "checksum": "md5:f8c75418bf501029df61803ae5a8c07c",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40S_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_140E.tif",
+      "size": 37900836,
+      "checksum": "md5:64bb8c4ee44d3ab8350ad087a86d7205",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_40E.tif",
+      "size": 100306266,
+      "checksum": "md5:aa2990df7f9d3a83ed3216eb7c993180",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_40E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_40W.tif",
+      "size": 34214940,
+      "checksum": "md5:ced6199c4761934a20ab2df3e512bf5c",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_40W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_0W.tif",
+      "size": 261994510,
+      "checksum": "md5:7aef6ab33dbcb3c48b3a7aebb9f688c2",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021.vrt",
+      "size": 44022,
+      "checksum": "md5:b78e2e8f7b08e8162987ce754e90676a",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021.vrt/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_120W.tif",
+      "size": 34138940,
+      "checksum": "md5:14dfb6fd7f0bcd7bda29cad37dfa27da",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_120W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_0W.tif",
+      "size": 56755216,
+      "checksum": "md5:e8f4570d0d006dc98df65fc12ceb92b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_60W.tif",
+      "size": 34138940,
+      "checksum": "md5:8a1d5081f44f24c81f76a8be311ed5f0",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_160E.tif",
+      "size": 34138943,
+      "checksum": "md5:24e59b4b9df665a24c8ef48d58070c63",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_160E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_60W.tif",
+      "size": 34452665,
+      "checksum": "md5:2d9b706b54a9dafd3d5370b462c9da91",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_60E.tif",
+      "size": 67383532,
+      "checksum": "md5:d719a295c512a538e05d39f8f4b7a228",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_60E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_120W.tif",
+      "size": 65236201,
+      "checksum": "md5:57e701d415342154861e06db2e587c61",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_120W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_180W.tif",
+      "size": 34142797,
+      "checksum": "md5:a76fdde1906281c53d419d7b37d5d6df",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_180W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_60N_160W.tif",
+      "size": 34140426,
+      "checksum": "md5:1a66975c8cdd063e814086b8b62ac3f1",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_60N_160W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_0W.tif",
+      "size": 39308577,
+      "checksum": "md5:727dbb4211f8857b9f6c937d4538a084",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_20E.tif",
+      "size": 43125564,
+      "checksum": "md5:279bbfe88f9b2f67540dc7ec77506064",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_80W.tif",
+      "size": 34140577,
+      "checksum": "md5:81ac3ec29bf2c3ad854416997487a8e6",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_20W.tif",
+      "size": 34185669,
+      "checksum": "md5:dd7cfeb017d717816995ab6ead178099",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_20W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_180W.tif",
+      "size": 34141105,
+      "checksum": "md5:beb52a338831b37d76121ca37c0f3ad2",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_180W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_120W.tif",
+      "size": 34184670,
+      "checksum": "md5:9762ed83db80edd2213fbdd8b26a0a25",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_120W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_20E.tif",
+      "size": 81879291,
+      "checksum": "md5:56b9aea2f572c5b5ad4467870f9dc773",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_40W.tif",
+      "size": 34325667,
+      "checksum": "md5:c02b23122cec79cb7fd9635be1f754e4",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_40W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_100E.tif",
+      "size": 34238193,
+      "checksum": "md5:a500da60e0404949ececa00a577ed8de",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_120E.tif",
+      "size": 34854817,
+      "checksum": "md5:96747a8e374165ed5162f010ea4503ac",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_160E.tif",
+      "size": 34141425,
+      "checksum": "md5:33e29493ba5ed0796dcf6283cffb8a7f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_160E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_140E.tif",
+      "size": 34141205,
+      "checksum": "md5:0033879e9f547c74f89eaa155e003493",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_160W.tif",
+      "size": 34551922,
+      "checksum": "md5:a3b2cc28f1f56af155d89bb5f9fe19a2",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_160W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_80N_140W.tif",
+      "size": 34177244,
+      "checksum": "md5:c8ea0c6590bd7a08850b0637a99228f7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_80N_140W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_120W.tif",
+      "size": 41962376,
+      "checksum": "md5:1cd7d32bab2134e3f249f9ebb3adcdad",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_120W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_60E.tif",
+      "size": 34138952,
+      "checksum": "md5:e6e0715b458149f1008d606aef83d73d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_60E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_20E.tif",
+      "size": 110121300,
+      "checksum": "md5:3c49367a1b83d4e12a5ef21478b0436f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_40E.tif",
+      "size": 35886713,
+      "checksum": "md5:a7ad4f847e8d5a9a52e425d2b1f24185",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_40E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_80E.tif",
+      "size": 80692030,
+      "checksum": "md5:c6c45e1cd978c0994b7bd66aee1dc1a2",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_80E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_80W.tif",
+      "size": 64175772,
+      "checksum": "md5:1a9d6885dc3ec5055821e24e9476945b",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_100E.tif",
+      "size": 88462242,
+      "checksum": "md5:19a48191163a6b97bd2c894037447f52",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_100W.tif",
+      "size": 54964941,
+      "checksum": "md5:432ab4c65856c7eac8cb4d223d82908d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_0W.tif",
+      "size": 41771251,
+      "checksum": "md5:7a24c5b72dec6215184ba3e17becea4f",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_20E.tif",
+      "size": 55750450,
+      "checksum": "md5:b9fe64a3ec14325a864085a9ad7136b1",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_20E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_40E.tif",
+      "size": 35637893,
+      "checksum": "md5:496d6aca03d774f0a7b2f8745e244ae7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_40E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_40W.tif",
+      "size": 34138940,
+      "checksum": "md5:7fdd9a067d826981e09f64bf991dbb42",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_40W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_60W.tif",
+      "size": 84339345,
+      "checksum": "md5:601b16905487115402582f1699021950",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_60W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_80W.tif",
+      "size": 68310004,
+      "checksum": "md5:b52b0cb8a390e55a053acc5387fd6144",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_80W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_100W.tif",
+      "size": 34138940,
+      "checksum": "md5:d917c6dfb4c4c1fe7a1c91fa42d22616",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_100W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_160W.tif",
+      "size": 34285672,
+      "checksum": "md5:fae057ffba1833fcd843b80c63c38b9a",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_160W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_0S_0W.tif",
+      "size": 59604991,
+      "checksum": "md5:3ecc84e78ed649df1d6802ca7b5e284a",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_0S_0W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_20W.tif",
+      "size": 72541728,
+      "checksum": "md5:753115e68db5bee2d3386528ca7030e7",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_20W.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_100E.tif",
+      "size": 384430358,
+      "checksum": "md5:50cc481a5d1511f3f6eaf1f82c209ecf",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_100E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_140E.tif",
+      "size": 34138940,
+      "checksum": "md5:0680e27ac4ad060b56887a376299fc84",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_140E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20N_120E.tif",
+      "size": 42222766,
+      "checksum": "md5:38d10a642862c8216e6055c145d00262",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20N_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_20S_120E.tif",
+      "size": 37715727,
+      "checksum": "md5:2f5e93221ec6b0148bde30fab1e05182",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_20S_120E.tif/content"
+      }
+    },
+    {
+      "key": "GISA_new_1972_2021_40N_80E.tif",
+      "size": 76478334,
+      "checksum": "md5:1b5ccec22599192f180156a5363a807d",
+      "links": {
+        "self": "https://zenodo.org/api/records/14848113/files/GISA_new_1972_2021_40N_80E.tif/content"
+      }
+    }
+  ]
+}

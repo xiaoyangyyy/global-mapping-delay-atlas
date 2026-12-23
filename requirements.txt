@@ -1,0 +1,12 @@
+affine==2.4.0
+duckdb==1.4.2
+geopandas==1.1.1
+numpy==2.2.6
+pandas==2.2.3
+psutil==5.9.5
+protobuf==5.29.6
+pyarrow==22.0.0
+pyogrio==0.12.1
+rasterio==1.4.3
+requests==2.32.4
+shapely==2.1.2

@@ -1,0 +1,26 @@
+{
+  "status": "full_panel_read_and_checked",
+  "grids": 276011317,
+  "rows": 5520226340,
+  "years": [
+    2007,
+    2026
+  ],
+  "layers": [
+    "country",
+    "city",
+    "population",
+    "night_lights"
+  ],
+  "ntl_coverage": [
+    2007,
+    2024
+  ],
+  "historical_borders": [
+    2007,
+    2019
+  ],
+  "population_overlap_year": 2015,
+  "panel_parts": 3360,
+  "completed": "Wed Dec 23 05:25:32 2026"
+}

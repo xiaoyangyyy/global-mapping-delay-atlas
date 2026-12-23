@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "name": "Harmonized_DN_NTL_2007_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626109",
+      "size": 36230298,
+      "computed_md5": "23b255f6f80b7a91466bc584b27dacd4"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2008_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626016",
+      "size": 36364284,
+      "computed_md5": "2ff25c7622437575655ba9f6f54858d1"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2009_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626019",
+      "size": 34842068,
+      "computed_md5": "54065ac57523b0ae7ad6043be4ded88d"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2010_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626022",
+      "size": 38841372,
+      "computed_md5": "50cbe2e5853d8456021920893ce81043"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2011_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626025",
+      "size": 38809934,
+      "computed_md5": "e08cfabea10ef7933a82d63d69b665e8"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2012_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626031",
+      "size": 38196812,
+      "computed_md5": "b8d84119fb79cb2db9ce45a6d7062a24"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2013_calDMSP.tif",
+      "download_url": "https://ndownloader.figshare.com/files/17626034",
+      "size": 37969756,
+      "computed_md5": "2978df44c1120354c6646283febf8611"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2014_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065276",
+      "size": 22251228,
+      "computed_md5": "8aa2766d611208ad03038883bd60042c"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2015_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065321",
+      "size": 22437216,
+      "computed_md5": "481a59ead274e4e9a52358a4010890fe"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2016_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065291",
+      "size": 21834153,
+      "computed_md5": "63208e9e5259b2d5a030096842a15b77"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2017_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065282",
+      "size": 25602042,
+      "computed_md5": "1a00b63bc1e4e64f25390393dbdc5b89"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2018_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065288",
+      "size": 25617984,
+      "computed_md5": "58a07e1684160f49267c18e0c1f0ab1f"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2019_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065285",
+      "size": 25530587,
+      "computed_md5": "c716468dd7c3d824552fd0ab2d140b31"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2020_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065297",
+      "size": 24996479,
+      "computed_md5": "5b83de86be4303810f6dcf3a1d8185e9"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2021_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065294",
+      "size": 28397367,
+      "computed_md5": "ed15964f9953acb237b027837010ef2c"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2022_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065303",
+      "size": 28777699,
+      "computed_md5": "5cef65eee189aa08e15cdb6f75526a73"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2023_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065300",
+      "size": 30977139,
+      "computed_md5": "40e15eeae3803500050ad35044e1db1a"
+    },
+    {
+      "name": "Harmonized_DN_NTL_2024_simVIIRS.tif",
+      "download_url": "https://ndownloader.figshare.com/files/57065306",
+      "size": 31746836,
+      "computed_md5": "47fa4a4b4ec7eac15f6bfc046186a595"
+    }
+  ]
+}

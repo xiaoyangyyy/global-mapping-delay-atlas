@@ -1,0 +1,11 @@
+{
+  "osm_until_utc": "2026-12-14T01:00:01Z",
+  "gisa_end": 2021,
+  "tiles_gisa": 96,
+  "grids": 276011317,
+  "osm_located": 784511836,
+  "osm_unlocated": 4862,
+  "right_censored": 27296957,
+  "checks": "passed",
+  "finished_local": "Tue Dec 22 19:11:15 2026"
+}
